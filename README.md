@@ -72,9 +72,15 @@ uses gpt-4.1 there).
 
 ## AI use (honest note)
 
-**EDIT THIS TO MATCH WHAT YOU ACTUALLY DID.** Example: I used Claude, an AI assistant,
-throughout. It explained BM25, retrieval and prompt injection, wrote the first version of
-`solution.py`, the tests and the evaluation script, and drafted this README and
-RESEARCH.md. I ran every test and evaluation myself, found the failures (rate limits,
-number words, calculated figures) from the debug output, and decided each fix. I can
-explain every function.
+## AI use (honest note)
+
+I used Claude, an AI assistant, to write most of the code, tests and docs. My part:
+- Set up the project on my laptop and solved the setup blocks (Smart App Control
+  stopping pip, no Git, GitHub Models retired, so I switched to a free Groq key).
+- Ran every test and evaluation myself, and used debug runs to trace failures.
+- Spotted that a fix had broken a correct answer (the "3 late marks" question), which
+  led to converting number words on both sides.
+- Asked for a hidden-test simulation on a new handbook. It exposed a too-tight cut-off
+  and a flaky answer ("from day 3") that I caught by re-running the question in a loop.
+- Made edits by hand and checked every fix with a re-run before keeping it.
+All scores in RESEARCH.md come from my own runs, failures included.
